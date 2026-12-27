@@ -154,6 +154,23 @@
       "away_avail": 1.0,
       "home_euro": 24,
       "away_euro": 24
+    },
+    {
+      "league": "EPL",
+      "home": "Crystal Palace",
+      "away": "Arsenal",
+      "score": "1\u20131",
+      "clock": "90'",
+      "p_H": 0.0,
+      "p_D": 100.0,
+      "p_A": 0.0,
+      "called": "D",
+      "called_prob": 100.0,
+      "lineup_status": "Not available",
+      "home_avail": 0.71,
+      "away_avail": 0.89,
+      "home_euro": 24,
+      "away_euro": 23
     }
   ],
   "upcoming": [
