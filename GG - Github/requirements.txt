@@ -1,8 +1,0 @@
-pandas
-numpy
-scikit-learn
-scipy
-requests
-matplotlib
-# optional for historical player stats:
-# soccerdata
