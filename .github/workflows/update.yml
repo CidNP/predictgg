@@ -1,0 +1,55 @@
+name: Update Sharpz Football Dashboard
+
+on:
+  schedule:
+    # Live refresh every 30 minutes
+    - cron: "*/30 * * * *"
+    # Daily full rebuild at 06:15 UTC
+    - cron: "15 6 * * *"
+  workflow_dispatch: {}
+
+permissions:
+  contents: write
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install dependencies
+        run: pip install -r requirements.txt
+
+      - name: Determine run type
+        id: mode
+        run: |
+          if [ "${{ github.event.schedule }}" = "15 6 * * *" ]; then
+            echo "mode=full" >> $GITHUB_OUTPUT
+          elif [ -z "${{ github.event.schedule }}" ]; then
+            echo "mode=full" >> $GITHUB_OUTPUT
+          else
+            echo "mode=live" >> $GITHUB_OUTPUT
+          fi
+
+      - name: Full pipeline rebuild
+        if: steps.mode.outputs.mode == 'full'
+        run: python run_all.py
+
+      - name: Live-only refresh
+        if: steps.mode.outputs.mode == 'live'
+        run: python update_live.py
+
+      - name: Commit updated data and HTML
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add index.html performance.html data outputs
+          git diff --cached --quiet || git commit -m "Auto-update: live predictions & dashboard [skip ci]"
+          git push
