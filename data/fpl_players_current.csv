@@ -239,7 +239,7 @@ Crystal Palace,Henderson,990,0,0,0,1.0,0.0,0.0
 Crystal Palace,Benitez,450,0,0,0,1.0,0.0,0.0
 Crystal Palace,Richards,1440,0,0,0,1.0,0.0,0.0
 Crystal Palace,Canvot,1007,0,0,0,1.0,0.0,0.0
-Crystal Palace,Mitchell,1098,2,0,0,0.5,0.09523809523809523,0.0
+Crystal Palace,Mitchell,1098,2,0,0,1.0,0.09523809523809523,0.0
 Crystal Palace,Sosa,0,0,0,0,0.0,0.0,0.0
 Crystal Palace,Chadi Riad,72,0,0,0,0.0,0.0,0.0
 Crystal Palace,Mingueza,482,0,0,0,1.0,0.0,0.0
@@ -256,7 +256,7 @@ Crystal Palace,Doucouré,0,0,0,0,0.5,0.0,0.0
 Crystal Palace,J.Rak-Sakyi,0,0,0,0,0.0,0.0,0.0
 Crystal Palace,Cardines,0,0,0,0,0.0,0.0,0.0
 Crystal Palace,Drakes-Thomas,0,0,0,0,1.0,0.0,0.0
-Crystal Palace,Strand Larsen,712,3,2,0,0.5,0.14285714285714285,0.09523809523809523
+Crystal Palace,Strand Larsen,712,3,2,0,1.0,0.14285714285714285,0.09523809523809523
 Crystal Palace,Mateta,489,5,0,0,0.0,0.23809523809523808,0.0
 Crystal Palace,Nketiah,317,1,1,0,1.0,0.047619047619047616,0.047619047619047616
 Crystal Palace,Uche,0,0,0,0,0.0,0.0,0.0
@@ -509,39 +509,39 @@ Man City,McAidoo,32,0,0,0,1.0,0.0,0.0
 Man City,Braithwaite,1,0,0,0,1.0,0.0,0.0
 Man City,Allan,41,0,0,0,1.0,0.0,0.0
 Man City,Samba,0,0,0,0,1.0,0.0,0.0
-Man United,Tielemans,1051,1,1,0,1.0,0.05,0.047619047619047616
+Man United,Tielemans,1136,2,1,0,1.0,0.09090909090909091,0.043478260869565216
 Man United,Baleba,232,0,0,0,0.0,0.0,0.0
-Man United,Andrey Santos,571,0,0,0,1.0,0.0,0.0
+Man United,Andrey Santos,582,0,0,0,1.0,0.0,0.0
 Man United,Darlow,0,0,0,0,1.0,0.0,0.0
-Man United,Lammens,1442,0,0,0,1.0,0.0,0.0
+Man United,Lammens,1530,0,0,0,1.0,0.0,0.0
 Man United,Bayindir,0,0,0,0,0.0,0.0,0.0
 Man United,Heaton,0,0,0,0,1.0,0.0,0.0
-Man United,Dorgu,468,1,2,0,1.0,0.05,0.09523809523809523
+Man United,Dorgu,534,1,2,0,1.0,0.045454545454545456,0.08695652173913043
 Man United,De Ligt,256,0,0,0,0.5,0.0,0.0
-Man United,Dalot,1173,0,1,0,1.0,0.0,0.047619047619047616
-Man United,Maguire,1271,0,2,0,1.0,0.0,0.09523809523809523
+Man United,Dalot,1194,0,1,0,1.0,0.0,0.043478260869565216
+Man United,Maguire,1359,0,2,0,1.0,0.0,0.08695652173913043
 Man United,Martinez,791,0,0,0,0.5,0.0,0.0
 Man United,Yoro,630,0,0,0,0.0,0.0,0.0
-Man United,Heaven,340,0,0,0,1.0,0.0,0.0
-Man United,Mazraoui,361,0,1,0,1.0,0.0,0.047619047619047616
-Man United,Shaw,787,1,1,0,1.0,0.05,0.047619047619047616
+Man United,Heaven,352,0,0,0,1.0,0.0,0.0
+Man United,Mazraoui,436,0,1,0,1.0,0.0,0.043478260869565216
+Man United,Shaw,875,1,1,0,1.0,0.045454545454545456,0.043478260869565216
 Man United,Amass,0,0,0,0,1.0,0.0,0.0
 Man United,Fredricson,0,0,0,0,0.0,0.0,0.0
-Man United,B.Fernandes,1352,7,4,0,1.0,0.35,0.19047619047619047
-Man United,Mbeumo,1248,5,2,0,1.0,0.25,0.09523809523809523
-Man United,Cunha,883,3,4,0,0.5,0.15,0.19047619047619047
-Man United,Rashford,489,0,2,0,1.0,0.0,0.09523809523809523
-Man United,Mount,423,0,0,0,1.0,0.0,0.0
+Man United,B.Fernandes,1440,7,5,0,1.0,0.3181818181818182,0.21739130434782608
+Man United,Mbeumo,1324,5,2,0,1.0,0.22727272727272727,0.08695652173913043
+Man United,Cunha,883,3,4,0,0.5,0.13636363636363635,0.17391304347826086
+Man United,Rashford,574,1,2,0,1.0,0.045454545454545456,0.08695652173913043
+Man United,Mount,511,0,1,0,1.0,0.0,0.043478260869565216
 Man United,Amad,474,0,0,0,1.0,0.0,0.0
-Man United,Mainoo,939,0,1,0,1.0,0.0,0.047619047619047616
+Man United,Mainoo,1027,0,1,0,1.0,0.0,0.043478260869565216
 Man United,Ugarte,0,0,0,0,0.0,0.0,0.0
 Man United,J.Fletcher,0,0,0,0,1.0,0.0,0.0
-Man United,Lacey,96,0,0,0,1.0,0.0,0.0
+Man United,Lacey,98,0,0,0,1.0,0.0,0.0
 Man United,Collyer,0,0,0,0,0.0,0.0,0.0
 Man United,Bendito Mantato,0,0,0,0,1.0,0.0,0.0
 Man United,Fletcher,0,0,0,0,1.0,0.0,0.0
-Man United,Šeško,76,1,0,0,0.0,0.05,0.0
-Man United,Zirkzee,346,1,0,0,1.0,0.05,0.0
+Man United,Šeško,76,1,0,0,0.0,0.045454545454545456,0.0
+Man United,Zirkzee,348,1,0,0,1.0,0.045454545454545456,0.0
 Man United,Obi,0,0,0,0,0.0,0.0,0.0
 Man United,Armer,0,0,0,0,1.0,0.0,0.0
 Man United,Munro,0,0,0,0,1.0,0.0,0.0
@@ -580,35 +580,35 @@ Newcastle,Salia,0,0,0,0,1.0,0.0,0.0
 Newcastle,Mills,0,0,0,0,1.0,0.0,0.0
 Newcastle,Thompson,0,0,0,0,1.0,0.0,0.0
 Newcastle,Bernardinho Cá,0,0,0,0,1.0,0.0,0.0
-Nott'm Forest,Delap,1062,5,2,0,1.0,0.29411764705882354,0.13333333333333333
-Nott'm Forest,Muñoz,1169,0,2,0,1.0,0.0,0.13333333333333333
-Nott'm Forest,Sels,1442,0,0,0,1.0,0.0,0.0
+Nott'm Forest,Delap,1150,5,2,0,1.0,0.29411764705882354,0.13333333333333333
+Nott'm Forest,Muñoz,1212,0,2,0,1.0,0.0,0.13333333333333333
+Nott'm Forest,Sels,1530,0,0,0,1.0,0.0,0.0
 Nott'm Forest,John,0,0,0,0,1.0,0.0,0.0
-Nott'm Forest,N.Williams,1308,1,1,0,1.0,0.058823529411764705,0.06666666666666667
+Nott'm Forest,N.Williams,1353,1,1,0,1.0,0.058823529411764705,0.06666666666666667
 Nott'm Forest,Morato,0,0,0,0,0.0,0.0,0.0
-Nott'm Forest,Milenković,810,0,1,0,1.0,0.0,0.06666666666666667
-Nott'm Forest,Murillo,1351,0,1,0,1.0,0.0,0.06666666666666667
+Nott'm Forest,Milenković,834,0,1,0,1.0,0.0,0.06666666666666667
+Nott'm Forest,Murillo,1439,0,1,0,1.0,0.0,0.06666666666666667
 Nott'm Forest,Aina,441,0,0,0,1.0,0.0,0.0
-Nott'm Forest,Jair Cunha,1256,1,0,0,1.0,0.058823529411764705,0.0
+Nott'm Forest,Jair Cunha,1319,1,0,0,1.0,0.058823529411764705,0.0
 Nott'm Forest,Savona,0,0,0,0,0.0,0.0,0.0
 Nott'm Forest,O.Richards,0,0,0,0,1.0,0.0,0.0
 Nott'm Forest,Abbott,0,0,0,0,0.0,0.0,0.0
-Nott'm Forest,Netz,182,0,0,0,1.0,0.0,0.0
+Nott'm Forest,Netz,270,0,0,0,1.0,0.0,0.0
 Nott'm Forest,Bindon,0,0,0,0,0.0,0.0,0.0
-Nott'm Forest,Gibbs-White,1352,3,4,0,1.0,0.17647058823529413,0.26666666666666666
+Nott'm Forest,Gibbs-White,1440,3,4,0,1.0,0.17647058823529413,0.26666666666666666
 Nott'm Forest,Hudson-Odoi,89,0,0,0,1.0,0.0,0.0
-Nott'm Forest,Ndoye,882,4,1,0,1.0,0.23529411764705882,0.06666666666666667
+Nott'm Forest,Ndoye,945,4,1,0,1.0,0.23529411764705882,0.06666666666666667
 Nott'm Forest,Hutchinson,0,0,0,0,0.0,0.0,0.0
 Nott'm Forest,Bakwa,0,0,0,0,0.0,0.0,0.0
-Nott'm Forest,McAtee,995,0,0,0,1.0,0.0,0.0
+Nott'm Forest,McAtee,1019,0,0,0,1.0,0.0,0.0
 Nott'm Forest,Dominguez,74,0,0,0,0.5,0.0,0.0
-Nott'm Forest,I.Sangaré,323,0,1,0,1.0,0.0,0.06666666666666667
+Nott'm Forest,I.Sangaré,411,0,1,0,1.0,0.0,0.06666666666666667
 Nott'm Forest,Yates,379,1,0,0,1.0,0.058823529411764705,0.0
 Nott'm Forest,Wood,204,0,0,0,0.0,0.0,0.0
-Nott'm Forest,Igor Jesus,548,2,0,0,1.0,0.11764705882352941,0.0
+Nott'm Forest,Igor Jesus,573,2,0,0,1.0,0.11764705882352941,0.0
 Nott'm Forest,Kalimuendo,67,0,0,0,1.0,0.0,0.0
-Nott'm Forest,Schlager,1233,0,2,0,1.0,0.0,0.13333333333333333
-Nott'm Forest,Diomande,705,0,0,0,1.0,0.0,0.0
+Nott'm Forest,Schlager,1296,0,2,0,1.0,0.0,0.13333333333333333
+Nott'm Forest,Diomande,793,0,0,0,1.0,0.0,0.0
 Nott'm Forest,Benda,0,0,0,0,1.0,0.0,0.0
 Nott'm Forest,McDonnell,0,0,0,0,1.0,0.0,0.0
 Tottenham,Van Hecke,1395,2,0,0,1.0,0.11764705882352941,0.0
