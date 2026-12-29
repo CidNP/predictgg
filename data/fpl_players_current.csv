@@ -35,7 +35,7 @@ Aston Villa,Mings,617,0,0,0,1.0,0.0,0.0
 Aston Villa,Pau,935,0,1,0,1.0,0.0,0.03571428571428571
 Aston Villa,Bogarde,16,0,0,0,1.0,0.0,0.0
 Aston Villa,Maatsen,1235,0,0,0,1.0,0.0,0.0
-Aston Villa,Lindelöf,1226,0,0,0,0.0,0.0,0.0
+Aston Villa,Lindelöf,1226,0,0,0,0.5,0.0,0.0
 Aston Villa,A.García,0,0,0,0,0.0,0.0,0.0
 Aston Villa,Nedeljkovic,0,0,0,0,0.0,0.0,0.0
 Aston Villa,Buendía,888,1,4,0,1.0,0.03333333333333333,0.14285714285714285
@@ -108,7 +108,7 @@ Brentford,Schuster,298,0,1,0,0.0,0.0,0.038461538461538464
 Brentford,Schade,1038,4,2,0,1.0,0.14285714285714285,0.07692307692307693
 Brentford,O.Dango,951,3,5,0,1.0,0.10714285714285714,0.19230769230769232
 Brentford,Damsgaard,874,0,1,0,1.0,0.0,0.038461538461538464
-Brentford,Jensen,445,0,2,0,1.0,0.0,0.07692307692307693
+Brentford,Jensen,445,0,2,0,0.0,0.0,0.07692307692307693
 Brentford,Janelt,1420,3,0,0,1.0,0.10714285714285714,0.0
 Brentford,Milambo,0,0,0,0,1.0,0.0,0.0
 Brentford,Carvalho,25,2,1,0,1.0,0.07142857142857142,0.038461538461538464
@@ -175,7 +175,7 @@ Chelsea,Hato,412,0,3,0,0.0,0.0,0.1
 Chelsea,Colwill,1230,2,0,0,1.0,0.06060606060606061,0.0
 Chelsea,M.Sarr,0,0,0,0,0.0,0.0,0.0
 Chelsea,Acheampong,1125,0,1,0,1.0,0.0,0.03333333333333333
-Chelsea,Palestra,330,0,0,0,1.0,0.0,0.0
+Chelsea,Palestra,330,0,0,0,0.0,0.0,0.0
 Chelsea,Palmer,1438,4,6,0,1.0,0.12121212121212122,0.2
 Chelsea,Neto,1296,3,6,0,1.0,0.09090909090909091,0.2
 Chelsea,Estêvão,380,2,0,0,1.0,0.06060606060606061,0.0
@@ -389,7 +389,7 @@ Ipswich,Taylor,0,0,0,0,1.0,0.0,0.0
 Ipswich,Clarke,572,2,2,0,1.0,0.1111111111111111,0.13333333333333333
 Ipswich,Ogbene,0,0,0,0,0.0,0.0,0.0
 Ipswich,Fatawu,1039,0,2,0,1.0,0.0,0.13333333333333333
-Ipswich,Emersonn,930,3,1,0,0.5,0.16666666666666666,0.06666666666666667
+Ipswich,Emersonn,930,3,1,0,1.0,0.16666666666666666,0.06666666666666667
 Ipswich,Hirst,0,0,0,0,0.0,0.0,0.0
 Ipswich,Philogene,380,0,0,0,1.0,0.0,0.0
 Ipswich,Szmodics,0,0,0,0,0.0,0.0,0.0
@@ -603,7 +603,7 @@ Nott'm Forest,Ndoye,945,4,1,0,1.0,0.23529411764705882,0.06666666666666667
 Nott'm Forest,Hutchinson,0,0,0,0,0.0,0.0,0.0
 Nott'm Forest,Bakwa,0,0,0,0,0.0,0.0,0.0
 Nott'm Forest,McAtee,1019,0,0,0,1.0,0.0,0.0
-Nott'm Forest,Dominguez,74,0,0,0,0.5,0.0,0.0
+Nott'm Forest,Dominguez,74,0,0,0,1.0,0.0,0.0
 Nott'm Forest,I.Sangaré,411,0,1,0,1.0,0.0,0.06666666666666667
 Nott'm Forest,Yates,379,1,0,0,1.0,0.058823529411764705,0.0
 Nott'm Forest,Wood,204,0,0,0,0.0,0.0,0.0
