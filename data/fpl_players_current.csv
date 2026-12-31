@@ -1,132 +1,132 @@
 team,player,minutes,goals,assists,games,availability,goal_share,assist_share
-Arsenal,Raya,1509,0,0,0,1.0,0.0,0.0
+Arsenal,Raya,1599,0,0,0,1.0,0.0,0.0
 Arsenal,Arrizabalaga,20,0,0,0,1.0,0.0,0.0
 Arsenal,Meslier,0,0,0,0,1.0,0.0,0.0
-Arsenal,Gabriel,1530,2,1,0,1.0,0.06896551724137931,0.038461538461538464
-Arsenal,J.Timber,683,1,0,0,1.0,0.034482758620689655,0.0
-Arsenal,Saliba,270,0,0,0,1.0,0.0,0.0
+Arsenal,Gabriel,1620,2,1,0,1.0,0.06451612903225806,0.03571428571428571
+Arsenal,J.Timber,773,1,0,0,1.0,0.03225806451612903,0.0
+Arsenal,Saliba,360,0,0,0,1.0,0.0,0.0
 Arsenal,Lewis-Skelly,501,0,0,0,1.0,0.0,0.0
-Arsenal,Calafiori,1088,1,3,0,1.0,0.034482758620689655,0.11538461538461539
-Arsenal,Hincapie,374,1,0,0,1.0,0.034482758620689655,0.0
-Arsenal,White,811,0,5,0,1.0,0.0,0.19230769230769232
+Arsenal,Calafiori,1088,1,3,0,1.0,0.03225806451612903,0.10714285714285714
+Arsenal,Hincapie,464,2,0,0,1.0,0.06451612903225806,0.0
+Arsenal,White,811,0,5,0,1.0,0.0,0.17857142857142858
 Arsenal,Mosquera,168,0,0,0,1.0,0.0,0.0
-Arsenal,Saka,596,3,0,0,0.0,0.10344827586206896,0.0
-Arsenal,Rice,1301,0,6,0,1.0,0.0,0.23076923076923078
-Arsenal,Eze,554,2,1,0,1.0,0.06896551724137931,0.038461538461538464
-Arsenal,Ødegaard,1383,5,2,0,1.0,0.1724137931034483,0.07692307692307693
-Arsenal,Madueke,922,2,1,0,1.0,0.06896551724137931,0.038461538461538464
-Arsenal,Merino,463,0,1,0,1.0,0.0,0.038461538461538464
+Arsenal,Saka,596,3,0,0,0.0,0.0967741935483871,0.0
+Arsenal,Rice,1384,0,6,0,1.0,0.0,0.21428571428571427
+Arsenal,Eze,560,2,1,0,1.0,0.06451612903225806,0.03571428571428571
+Arsenal,Ødegaard,1473,5,2,0,1.0,0.16129032258064516,0.07142857142857142
+Arsenal,Madueke,998,2,2,0,1.0,0.06451612903225806,0.07142857142857142
+Arsenal,Merino,463,0,1,0,1.0,0.0,0.03571428571428571
 Arsenal,Martinelli,0,0,0,0,0.0,0.0,0.0
-Arsenal,Zubimendi,107,0,0,0,1.0,0.0,0.0
-Arsenal,Dowman,123,0,0,0,1.0,0.0,0.0
+Arsenal,Zubimendi,113,0,0,0,1.0,0.0,0.0
+Arsenal,Dowman,136,0,0,0,1.0,0.0,0.0
 Arsenal,Nwaneri,0,0,0,0,0.0,0.0,0.0
 Arsenal,Fábio Vieira,0,0,0,0,0.0,0.0,0.0
 Arsenal,Nelson,0,0,0,0,0.0,0.0,0.0
-Arsenal,Gyökeres,338,0,1,0,1.0,0.0,0.038461538461538464
-Arsenal,Havertz,1232,7,1,0,1.0,0.2413793103448276,0.038461538461538464
+Arsenal,Gyökeres,351,0,1,0,1.0,0.0,0.03571428571428571
+Arsenal,Havertz,1308,7,2,0,1.0,0.22580645161290322,0.07142857142857142
 Arsenal,G.Jesus,0,0,0,0,0.0,0.0,0.0
-Arsenal,Konsa,1091,1,0,0,1.0,0.034482758620689655,0.0
-Arsenal,Bruno G.,856,3,0,0,1.0,0.10344827586206896,0.0
-Arsenal,Tzolis,841,1,4,0,1.0,0.034482758620689655,0.15384615384615385
+Arsenal,Konsa,1092,1,0,0,1.0,0.03225806451612903,0.0
+Arsenal,Bruno G.,946,3,0,0,1.0,0.0967741935483871,0.0
+Arsenal,Tzolis,924,2,4,0,1.0,0.06451612903225806,0.14285714285714285
 Aston Villa,M.Bizot,90,0,0,0,1.0,0.0,0.0
 Aston Villa,Digne,0,0,0,0,0.0,0.0,0.0
-Aston Villa,Cash,988,0,1,0,1.0,0.0,0.03571428571428571
-Aston Villa,Mings,617,0,0,0,1.0,0.0,0.0
-Aston Villa,Pau,935,0,1,0,1.0,0.0,0.03571428571428571
+Aston Villa,Cash,1078,0,1,0,1.0,0.0,0.03333333333333333
+Aston Villa,Mings,656,0,0,0,0.0,0.0,0.0
+Aston Villa,Pau,1025,1,1,0,1.0,0.03125,0.03333333333333333
 Aston Villa,Bogarde,16,0,0,0,1.0,0.0,0.0
-Aston Villa,Maatsen,1235,0,0,0,1.0,0.0,0.0
+Aston Villa,Maatsen,1315,0,0,0,1.0,0.0,0.0
 Aston Villa,Lindelöf,1226,0,0,0,0.5,0.0,0.0
 Aston Villa,A.García,0,0,0,0,0.0,0.0,0.0
 Aston Villa,Nedeljkovic,0,0,0,0,0.0,0.0,0.0
-Aston Villa,Buendía,888,1,4,0,1.0,0.03333333333333333,0.14285714285714285
+Aston Villa,Buendía,897,1,4,0,1.0,0.03125,0.13333333333333333
 Aston Villa,Bailey,0,0,0,0,0.0,0.0,0.0
-Aston Villa,McGinn,1331,2,5,0,1.0,0.06666666666666667,0.17857142857142858
-Aston Villa,Barkley,517,0,0,0,1.0,0.0,0.0
-Aston Villa,Kamara,1376,0,1,0,1.0,0.0,0.03571428571428571
+Aston Villa,McGinn,1421,3,6,0,1.0,0.09375,0.2
+Aston Villa,Barkley,526,0,0,0,1.0,0.0,0.0
+Aston Villa,Kamara,1456,0,1,0,1.0,0.0,0.03333333333333333
 Aston Villa,Onana,0,0,0,0,0.0,0.0,0.0
 Aston Villa,Iling Jr,0,0,0,0,0.0,0.0,0.0
 Aston Villa,Burrowes,0,0,0,0,1.0,0.0,0.0
 Aston Villa,George Hemmings,317,0,0,0,1.0,0.0,0.0
-Aston Villa,Alysson,663,8,2,0,0.5,0.26666666666666666,0.07142857142857142
-Aston Villa,Manzambi,961,3,8,0,1.0,0.1,0.2857142857142857
-Aston Villa,Gomes,748,2,2,0,0.0,0.06666666666666667,0.07142857142857142
+Aston Villa,Alysson,692,8,2,0,1.0,0.25,0.06666666666666667
+Aston Villa,Manzambi,1041,3,9,0,1.0,0.09375,0.3
+Aston Villa,Gomes,748,2,2,0,1.0,0.0625,0.06666666666666667
 Aston Villa,Watkins,0,0,0,0,0.0,0.0,0.0
 Aston Villa,Abraham,71,0,0,0,1.0,0.0,0.0
 Aston Villa,Garnacho,34,0,0,0,1.0,0.0,0.0
-Aston Villa,N.Jackson,1261,10,2,0,1.0,0.3333333333333333,0.07142857142857142
-Aston Villa,Madjo,95,2,0,0,1.0,0.06666666666666667,0.0
-Aston Villa,Ruggeri,159,0,0,0,1.0,0.0,0.0
-Aston Villa,Suzuki,1440,0,0,0,1.0,0.0,0.0
+Aston Villa,N.Jackson,1341,10,2,0,1.0,0.3125,0.06666666666666667
+Aston Villa,Madjo,104,2,0,0,1.0,0.0625,0.0
+Aston Villa,Ruggeri,168,0,0,0,1.0,0.0,0.0
+Aston Villa,Suzuki,1530,0,0,0,1.0,0.0,0.0
 Aston Villa,Rowe,0,0,0,0,1.0,0.0,0.0
 Aston Villa,Lynch,0,0,0,0,0.0,0.0,0.0
 Aston Villa,Wan-Bissaka,389,0,0,0,1.0,0.0,0.0
-Aston Villa,Goretzka,304,1,0,0,0.0,0.03333333333333333,0.0
-Aston Villa,Harwood-Bellis,652,0,0,0,1.0,0.0,0.0
-Aston Villa,Mbaye,361,1,2,0,1.0,0.03333333333333333,0.07142857142857142
+Aston Villa,Goretzka,304,1,0,0,0.0,0.03125,0.0
+Aston Villa,Harwood-Bellis,742,0,0,0,1.0,0.0,0.0
+Aston Villa,Mbaye,421,1,2,0,1.0,0.03125,0.06666666666666667
 Aston Villa,Wright,0,0,0,0,1.0,0.0,0.0
 Aston Villa,Cissé,0,0,0,0,1.0,0.0,0.0
-Bournemouth,Petrović,1530,0,0,0,1.0,0.0,0.0
+Bournemouth,Petrović,1620,0,0,0,1.0,0.0,0.0
 Bournemouth,Forster,0,0,0,0,1.0,0.0,0.0
 Bournemouth,Dennis,0,0,0,0,0.0,0.0,0.0
-Bournemouth,Hill,1530,1,2,0,1.0,0.05,0.1111111111111111
-Bournemouth,Truffert,1513,0,1,0,0.0,0.0,0.05555555555555555
-Bournemouth,Diakité,57,0,0,0,1.0,0.0,0.0
+Bournemouth,Hill,1574,1,2,0,0.5,0.045454545454545456,0.1
+Bournemouth,Truffert,1513,0,1,0,1.0,0.0,0.05
+Bournemouth,Diakité,102,0,0,0,1.0,0.0,0.0
 Bournemouth,Milosavljević,0,0,0,0,1.0,0.0,0.0
 Bournemouth,Smith,1382,0,0,0,1.0,0.0,0.0
 Bournemouth,J.Araujo,0,0,0,0,1.0,0.0,0.0
-Bournemouth,Soler,15,0,0,0,1.0,0.0,0.0
-Bournemouth,Rayan,1375,1,0,0,1.0,0.05,0.0
-Bournemouth,Tavernier,1364,6,1,0,1.0,0.3,0.05555555555555555
-Bournemouth,Scott,852,1,3,0,1.0,0.05,0.16666666666666666
-Bournemouth,Kluivert,920,3,3,0,1.0,0.15,0.16666666666666666
-Bournemouth,Cook,458,0,1,0,1.0,0.0,0.05555555555555555
+Bournemouth,Soler,105,0,0,0,1.0,0.0,0.0
+Bournemouth,Rayan,1436,1,0,0,1.0,0.045454545454545456,0.0
+Bournemouth,Tavernier,1391,6,1,0,1.0,0.2727272727272727,0.05
+Bournemouth,Scott,880,1,3,0,1.0,0.045454545454545456,0.15
+Bournemouth,Kluivert,1010,4,4,0,1.0,0.18181818181818182,0.2
+Bournemouth,Cook,548,0,1,0,1.0,0.0,0.05
 Bournemouth,Gannon-Doak,105,0,0,0,1.0,0.0,0.0
-Bournemouth,Adams,1307,0,0,0,1.0,0.0,0.0
-Bournemouth,Brooks,171,0,0,0,1.0,0.0,0.0
-Bournemouth,Christie,623,0,1,0,1.0,0.0,0.05555555555555555
+Bournemouth,Adams,1397,0,0,0,1.0,0.0,0.0
+Bournemouth,Brooks,199,1,0,0,1.0,0.045454545454545456,0.0
+Bournemouth,Christie,684,0,1,0,0.0,0.0,0.05
 Bournemouth,Tóth.A,17,0,0,0,0.0,0.0,0.0
-Bournemouth,Adli,212,1,0,0,1.0,0.05,0.0
-Bournemouth,Kroupi.Jr,328,0,1,0,1.0,0.0,0.05555555555555555
-Bournemouth,Evanilson,1341,6,5,0,1.0,0.3,0.2777777777777778
+Bournemouth,Adli,212,1,0,0,1.0,0.045454545454545456,0.0
+Bournemouth,Kroupi.Jr,390,0,1,0,1.0,0.0,0.05
+Bournemouth,Evanilson,1417,6,5,0,1.0,0.2727272727272727,0.25
 Bournemouth,Enes Ünal,0,0,0,0,0.0,0.0,0.0
-Bournemouth,Rodríguez,78,0,0,0,1.0,0.0,0.0
-Bournemouth,Silva,1530,1,0,0,1.0,0.05,0.0
+Bournemouth,Rodríguez,91,0,1,0,1.0,0.0,0.05
+Bournemouth,Silva,1620,1,0,0,1.0,0.045454545454545456,0.0
 Bournemouth,Sanchez,18,0,0,0,0.0,0.0,0.0
 Bournemouth,Jebbison,31,0,0,0,1.0,0.0,0.0
 Bournemouth,Di Gregorio,0,0,0,0,1.0,0.0,0.0
-Brentford,Kelleher,1380,0,0,0,1.0,0.0,0.0
+Brentford,Kelleher,1470,0,0,0,1.0,0.0,0.0
 Brentford,Valdimarsson,57,0,0,0,1.0,0.0,0.0
 Brentford,Collins,241,0,0,0,0.0,0.0,0.0
-Brentford,Van den Berg,948,0,0,0,1.0,0.0,0.0
-Brentford,Lewis-Potter,1288,5,1,0,1.0,0.17857142857142858,0.038461538461538464
-Brentford,Ajer,1440,2,0,0,1.0,0.07142857142857142,0.0
-Brentford,Kayode,1371,1,1,0,1.0,0.03571428571428571,0.038461538461538464
+Brentford,Van den Berg,1038,0,0,0,1.0,0.0,0.0
+Brentford,Lewis-Potter,1369,5,1,0,1.0,0.16129032258064516,0.034482758620689655
+Brentford,Ajer,1530,2,0,0,1.0,0.06451612903225806,0.0
+Brentford,Kayode,1461,1,1,0,1.0,0.03225806451612903,0.034482758620689655
 Brentford,Henry,2,0,0,0,0.0,0.0,0.0
 Brentford,Hickey,350,0,0,0,0.0,0.0,0.0
 Brentford,Ji-soo,0,0,0,0,1.0,0.0,0.0
-Brentford,Schuster,298,0,1,0,0.0,0.0,0.038461538461538464
-Brentford,Schade,1038,4,2,0,1.0,0.14285714285714285,0.07692307692307693
-Brentford,O.Dango,951,3,5,0,1.0,0.10714285714285714,0.19230769230769232
-Brentford,Damsgaard,874,0,1,0,1.0,0.0,0.038461538461538464
-Brentford,Jensen,445,0,2,0,0.0,0.0,0.07692307692307693
-Brentford,Janelt,1420,3,0,0,1.0,0.10714285714285714,0.0
+Brentford,Schuster,298,0,1,0,0.0,0.0,0.034482758620689655
+Brentford,Schade,1128,4,3,0,1.0,0.12903225806451613,0.10344827586206896
+Brentford,O.Dango,968,3,5,0,1.0,0.0967741935483871,0.1724137931034483
+Brentford,Damsgaard,958,0,1,0,1.0,0.0,0.034482758620689655
+Brentford,Jensen,445,0,2,0,0.0,0.0,0.06896551724137931
+Brentford,Janelt,1510,3,0,0,1.0,0.0967741935483871,0.0
 Brentford,Milambo,0,0,0,0,1.0,0.0,0.0
-Brentford,Carvalho,25,2,1,0,1.0,0.07142857142857142,0.038461538461538464
-Brentford,Yarmoliuk,630,1,2,0,1.0,0.03571428571428571,0.07692307692307693
+Brentford,Carvalho,30,3,1,0,1.0,0.0967741935483871,0.034482758620689655
+Brentford,Yarmoliuk,711,1,2,0,1.0,0.03225806451612903,0.06896551724137931
 Brentford,Dasilva,0,0,0,0,1.0,0.0,0.0
-Brentford,Anthony,1051,2,4,0,1.0,0.07142857142857142,0.15384615384615385
-Brentford,Thiago,1174,3,4,0,1.0,0.10714285714285714,0.15384615384615385
-Brentford,Furo,0,0,0,0,0.5,0.0,0.0
-Brentford,Wilson,199,2,0,0,0.0,0.07142857142857142,0.0
-Brentford,M.Sangaré,1024,0,2,0,1.0,0.0,0.07692307692307693
-Brentford,Diouf,297,0,0,0,1.0,0.0,0.0
+Brentford,Anthony,1123,3,4,0,1.0,0.0967741935483871,0.13793103448275862
+Brentford,Thiago,1264,4,6,0,1.0,0.12903225806451613,0.20689655172413793
+Brentford,Furo,0,0,0,0,1.0,0.0,0.0
+Brentford,Wilson,199,2,0,0,0.0,0.06451612903225806,0.0
+Brentford,M.Sangaré,1033,0,2,0,1.0,0.0,0.06896551724137931
+Brentford,Diouf,306,0,0,0,1.0,0.0,0.0
 Brentford,Nunes,1,0,0,0,1.0,0.0,0.0
 Brentford,Fredrick,0,0,0,0,1.0,0.0,0.0
 Brentford,Balcombe,90,0,0,0,1.0,0.0,0.0
 Brighton,Verbruggen,1620,0,0,0,1.0,0.0,0.0
 Brighton,Steele,0,0,0,0,1.0,0.0,0.0
 Brighton,F.Kadıoğlu,1081,0,0,0,1.0,0.0,0.0
-Brighton,Boscagli,1125,0,3,0,0.5,0.0,0.08823529411764706
+Brighton,Boscagli,1125,0,3,0,1.0,0.0,0.08823529411764706
 Brighton,De Cuyper,1461,2,7,0,1.0,0.058823529411764705,0.20588235294117646
 Brighton,Dunk,839,1,0,0,0.0,0.029411764705882353,0.0
 Brighton,Coppola,0,0,0,0,1.0,0.0,0.0
@@ -160,96 +160,97 @@ Brighton,Cozier-Duberry,0,0,0,0,0.0,0.0,0.0
 Brighton,Andrés,1070,1,2,0,1.0,0.029411764705882353,0.058823529411764705
 Brighton,Azeez,11,0,0,0,1.0,0.0,0.0
 Brighton,Ibrahim,0,0,0,0,1.0,0.0,0.0
-Chelsea,Martinez,1154,0,0,0,1.0,0.0,0.0
-Chelsea,Rogers,1510,6,3,0,1.0,0.18181818181818182,0.1
-Chelsea,Henderson,773,2,1,0,1.0,0.06060606060606061,0.03333333333333333
-Chelsea,Welbeck,424,0,0,0,1.0,0.0,0.0
+Chelsea,Martinez,1244,0,0,0,1.0,0.0,0.0
+Chelsea,Rogers,1600,7,5,0,1.0,0.1891891891891892,0.14705882352941177
+Chelsea,Henderson,779,2,1,0,1.0,0.05405405405405406,0.029411764705882353
+Chelsea,Welbeck,424,0,0,0,0.5,0.0,0.0
 Chelsea,Sánchez,90,0,0,0,0.0,0.0,0.0
 Chelsea,Jörgensen,0,0,0,0,0.0,0.0,0.0
 Chelsea,James,292,0,0,0,0.0,0.0,0.0
 Chelsea,Chalobah,0,0,0,0,0.0,0.0,0.0
-Chelsea,Gusto,549,0,1,0,1.0,0.0,0.03333333333333333
-Chelsea,Fofana,652,0,1,0,1.0,0.0,0.03333333333333333
+Chelsea,Gusto,619,0,2,0,1.0,0.0,0.058823529411764705
+Chelsea,Fofana,652,0,1,0,1.0,0.0,0.029411764705882353
 Chelsea,B.Badiashile,0,0,0,0,0.0,0.0,0.0
-Chelsea,Hato,412,0,3,0,0.0,0.0,0.1
-Chelsea,Colwill,1230,2,0,0,1.0,0.06060606060606061,0.0
+Chelsea,Hato,412,0,3,0,0.0,0.0,0.08823529411764706
+Chelsea,Colwill,1320,2,0,0,1.0,0.05405405405405406,0.0
 Chelsea,M.Sarr,0,0,0,0,0.0,0.0,0.0
-Chelsea,Acheampong,1125,0,1,0,1.0,0.0,0.03333333333333333
+Chelsea,Acheampong,1144,0,1,0,1.0,0.0,0.029411764705882353
 Chelsea,Palestra,330,0,0,0,0.0,0.0,0.0
-Chelsea,Palmer,1438,4,6,0,1.0,0.12121212121212122,0.2
-Chelsea,Neto,1296,3,6,0,1.0,0.09090909090909091,0.2
-Chelsea,Estêvão,380,2,0,0,1.0,0.06060606060606061,0.0
-Chelsea,Gittens,0,0,0,0,1.0,0.0,0.0
-Chelsea,Caicedo,970,1,1,0,1.0,0.030303030303030304,0.03333333333333333
-Chelsea,Lavia,968,1,1,0,1.0,0.030303030303030304,0.03333333333333333
+Chelsea,Palmer,1517,4,6,0,1.0,0.10810810810810811,0.17647058823529413
+Chelsea,Neto,1379,3,6,0,1.0,0.08108108108108109,0.17647058823529413
+Chelsea,Estêvão,380,2,0,0,1.0,0.05405405405405406,0.0
+Chelsea,Gittens,6,0,0,0,1.0,0.0,0.0
+Chelsea,Caicedo,1053,3,1,0,1.0,0.08108108108108109,0.029411764705882353
+Chelsea,Lavia,1058,1,2,0,1.0,0.02702702702702703,0.058823529411764705
 Chelsea,D.Essugo,0,0,0,0,0.0,0.0,0.0
-Chelsea,Quenda,134,0,0,0,1.0,0.0,0.0
-Chelsea,João Pedro,614,8,3,0,0.5,0.24242424242424243,0.1
+Chelsea,Quenda,144,0,0,0,1.0,0.0,0.0
+Chelsea,João Pedro,624,9,3,0,1.0,0.24324324324324326,0.08823529411764706
 Chelsea,Marc Guiu,0,0,0,0,0.0,0.0,0.0
 Chelsea,Mheuka,0,0,0,0,1.0,0.0,0.0
-Chelsea,Emegha,255,4,0,0,0.0,0.12121212121212122,0.0
-Chelsea,Lacroix,724,0,1,0,1.0,0.0,0.03333333333333333
+Chelsea,Emegha,255,4,0,0,0.0,0.10810810810810811,0.0
+Chelsea,Lacroix,814,0,1,0,1.0,0.0,0.029411764705882353
 Chelsea,Penders,285,0,0,0,1.0,0.0,0.0
 Chelsea,Anselmino,0,0,0,0,0.0,0.0,0.0
-Chelsea,Barco,142,0,1,0,1.0,0.0,0.03333333333333333
-Chelsea,Chavarria,986,0,1,0,1.0,0.0,0.03333333333333333
+Chelsea,Barco,142,0,1,0,1.0,0.0,0.029411764705882353
+Chelsea,Chavarria,1076,0,1,0,1.0,0.0,0.029411764705882353
 Chelsea,Nicoll-Jazuli,3,0,0,0,1.0,0.0,0.0
 Chelsea,Sharman-Lowe,0,0,0,0,1.0,0.0,0.0
 Chelsea,Subuloye,0,0,0,0,1.0,0.0,0.0
 Chelsea,Watson,0,0,0,0,1.0,0.0,0.0
-Coventry,Pinnock,1362,0,0,0,1.0,0.0,0.0
-Coventry,Onyeka,518,0,0,0,1.0,0.0,0.0
-Coventry,Rushworth,1530,0,1,0,1.0,0.0,0.07692307692307693
+Chelsea,Ezenwata,79,0,0,0,1.0,0.0,0.0
+Coventry,Pinnock,1452,0,0,0,1.0,0.0,0.0
+Coventry,Onyeka,583,0,0,0,0.0,0.0,0.0
+Coventry,Rushworth,1620,0,1,0,1.0,0.0,0.07142857142857142
 Coventry,Dovin,0,0,0,0,0.0,0.0,0.0
 Coventry,Wilson,0,0,0,0,1.0,0.0,0.0
-Coventry,Thomas,1306,0,0,0,1.0,0.0,0.0
+Coventry,Thomas,1396,0,0,0,1.0,0.0,0.0
 Coventry,Kitching,0,0,0,0,0.0,0.0,0.0
-Coventry,van Ewijk,1412,0,1,0,1.0,0.0,0.07692307692307693
-Coventry,Dasilva,1109,1,1,0,1.0,0.058823529411764705,0.07692307692307693
+Coventry,van Ewijk,1502,0,2,0,1.0,0.0,0.14285714285714285
+Coventry,Dasilva,1109,1,1,0,1.0,0.05555555555555555,0.07142857142857142
 Coventry,Kesler-Hayden,3,0,0,0,1.0,0.0,0.0
 Coventry,Bidwell,0,0,0,0,1.0,0.0,0.0
 Coventry,Latibeaudiere,1,0,0,0,1.0,0.0,0.0
 Coventry,Woolfenden,0,0,0,0,0.0,0.0,0.0
 Coventry,Brau,0,0,0,0,0.0,0.0,0.0
 Coventry,Amenda,497,0,0,0,1.0,0.0,0.0
-Coventry,Rudoni,1215,4,3,0,1.0,0.23529411764705882,0.23076923076923078
-Coventry,Grimes,958,0,0,0,1.0,0.0,0.0
-Coventry,Sakamoto,919,3,0,0,1.0,0.17647058823529413,0.0
-Coventry,Mason-Clark,407,1,0,0,1.0,0.058823529411764705,0.0
+Coventry,Rudoni,1295,5,3,0,1.0,0.2777777777777778,0.21428571428571427
+Coventry,Grimes,1038,0,0,0,1.0,0.0,0.0
+Coventry,Sakamoto,1009,3,0,0,1.0,0.16666666666666666,0.0
+Coventry,Mason-Clark,416,1,0,0,1.0,0.05555555555555555,0.0
 Coventry,Eccles,0,0,0,0,0.0,0.0,0.0
-Coventry,Torp,701,0,1,0,1.0,0.0,0.07692307692307693
+Coventry,Torp,710,0,1,0,1.0,0.0,0.07142857142857142
 Coventry,Shepherd,0,0,0,0,1.0,0.0,0.0
 Coventry,Tchaouna,215,0,0,0,1.0,0.0,0.0
 Coventry,Borges Rodrigues,0,0,0,0,0.0,0.0,0.0
 Coventry,Andrews,0,0,0,0,0.0,0.0,0.0
 Coventry,Wright,0,0,0,0,0.0,0.0,0.0
-Coventry,Thomas-Asante,904,2,4,0,1.0,0.11764705882352941,0.3076923076923077
-Coventry,Simms,143,1,0,0,1.0,0.058823529411764705,0.0
+Coventry,Thomas-Asante,984,2,4,0,1.0,0.1111111111111111,0.2857142857142857
+Coventry,Simms,167,1,0,0,1.0,0.05555555555555555,0.0
 Coventry,Markelo,0,0,0,0,0.0,0.0,0.0
 Coventry,Bassette,0,0,0,0,0.0,0.0,0.0
-Coventry,Awoniyi,487,2,0,0,0.0,0.11764705882352941,0.0
-Coventry,Yirenkyi,725,0,0,0,0.0,0.0,0.0
-Coventry,Hamer,450,0,1,0,1.0,0.0,0.07692307692307693
-Coventry,Cherif,471,1,1,0,1.0,0.058823529411764705,0.07692307692307693
+Coventry,Awoniyi,487,2,0,0,0.0,0.1111111111111111,0.0
+Coventry,Yirenkyi,725,0,0,0,1.0,0.0,0.0
+Coventry,Hamer,459,0,1,0,1.0,0.0,0.07142857142857142
+Coventry,Cherif,471,1,1,0,1.0,0.05555555555555555,0.07142857142857142
 Coventry,Bentley,0,0,0,0,1.0,0.0,0.0
-Coventry,Gboho,460,1,0,0,1.0,0.058823529411764705,0.0
-Coventry,Mfuni,937,1,0,0,1.0,0.058823529411764705,0.0
-Crystal Palace,Guessand,157,0,0,0,1.0,0.0,0.0
-Crystal Palace,Disasi,949,1,1,0,1.0,0.045454545454545456,0.045454545454545456
-Crystal Palace,Henderson,1080,0,0,0,1.0,0.0,0.0
+Coventry,Gboho,525,1,0,0,1.0,0.05555555555555555,0.0
+Coventry,Mfuni,1027,1,0,0,1.0,0.05555555555555555,0.0
+Crystal Palace,Guessand,176,0,0,0,1.0,0.0,0.0
+Crystal Palace,Disasi,1039,1,1,0,1.0,0.045454545454545456,0.045454545454545456
+Crystal Palace,Henderson,1170,0,0,0,1.0,0.0,0.0
 Crystal Palace,Benitez,450,0,0,0,1.0,0.0,0.0
-Crystal Palace,Richards,1530,0,0,0,1.0,0.0,0.0
-Crystal Palace,Canvot,1093,0,0,0,1.0,0.0,0.0
-Crystal Palace,Mitchell,1188,2,0,0,1.0,0.09090909090909091,0.0
+Crystal Palace,Richards,1620,0,0,0,1.0,0.0,0.0
+Crystal Palace,Canvot,1183,0,0,0,1.0,0.0,0.0
+Crystal Palace,Mitchell,1215,2,0,0,1.0,0.09090909090909091,0.0
 Crystal Palace,Sosa,0,0,0,0,0.0,0.0,0.0
 Crystal Palace,Chadi Riad,72,0,0,0,0.0,0.0,0.0
 Crystal Palace,Mingueza,482,0,0,0,1.0,0.0,0.0
 Crystal Palace,Sarr,15,0,0,0,0.0,0.0,0.0
-Crystal Palace,Wharton,1510,1,1,0,1.0,0.045454545454545456,0.045454545454545456
-Crystal Palace,Yeremy,1160,3,5,0,1.0,0.13636363636363635,0.22727272727272727
-Crystal Palace,Hughes,44,0,0,0,1.0,0.0,0.0
+Crystal Palace,Wharton,1580,1,1,0,1.0,0.045454545454545456,0.045454545454545456
+Crystal Palace,Yeremy,1250,3,5,0,1.0,0.13636363636363635,0.22727272727272727
+Crystal Palace,Hughes,64,0,0,0,1.0,0.0,0.0
 Crystal Palace,Lerma,511,1,1,0,1.0,0.045454545454545456,0.045454545454545456
-Crystal Palace,Kamada,1488,1,4,0,1.0,0.045454545454545456,0.18181818181818182
+Crystal Palace,Kamada,1578,1,4,0,0.0,0.045454545454545456,0.18181818181818182
 Crystal Palace,Devenny,0,0,0,0,0.0,0.0,0.0
 Crystal Palace,Esse,0,0,0,0,0.0,0.0,0.0
 Crystal Palace,M.França,0,0,0,0,0.0,0.0,0.0
@@ -257,19 +258,19 @@ Crystal Palace,Doucouré,0,0,0,0,0.5,0.0,0.0
 Crystal Palace,J.Rak-Sakyi,0,0,0,0,0.0,0.0,0.0
 Crystal Palace,Cardines,0,0,0,0,0.0,0.0,0.0
 Crystal Palace,Drakes-Thomas,0,0,0,0,1.0,0.0,0.0
-Crystal Palace,Strand Larsen,735,3,2,0,1.0,0.13636363636363635,0.09090909090909091
+Crystal Palace,Strand Larsen,797,3,2,0,1.0,0.13636363636363635,0.09090909090909091
 Crystal Palace,Mateta,489,5,0,0,0.0,0.22727272727272727,0.0
-Crystal Palace,Nketiah,383,1,1,0,1.0,0.045454545454545456,0.045454545454545456
+Crystal Palace,Nketiah,410,1,1,0,1.0,0.045454545454545456,0.045454545454545456
 Crystal Palace,Uche,0,0,0,0,0.0,0.0,0.0
-Crystal Palace,McNeil,585,0,0,0,1.0,0.0,0.0
+Crystal Palace,McNeil,647,0,0,0,1.0,0.0,0.0
 Crystal Palace,Matthews,0,0,0,0,1.0,0.0,0.0
 Crystal Palace,Tomiyasu,189,0,0,0,1.0,0.0,0.0
-Crystal Palace,Khalaili,994,1,0,0,1.0,0.045454545454545456,0.0
-Crystal Palace,Gozo,39,0,0,0,1.0,0.0,0.0
+Crystal Palace,Khalaili,1072,1,0,0,1.0,0.045454545454545456,0.0
+Crystal Palace,Gozo,50,0,0,0,1.0,0.0,0.0
 Crystal Palace,Ahanor,160,0,0,0,0.0,0.0,0.0
 Crystal Palace,Chilwell,314,1,0,0,0.5,0.045454545454545456,0.0
 Crystal Palace,Timber,598,0,2,0,0.0,0.0,0.09090909090909091
-Crystal Palace,Osorio,365,2,5,0,1.0,0.09090909090909091,0.22727272727272727
+Crystal Palace,Osorio,435,2,5,0,1.0,0.09090909090909091,0.22727272727272727
 Crystal Palace,Benetton,0,0,0,0,1.0,0.0,0.0
 Crystal Palace,Benamar,0,0,0,0,1.0,0.0,0.0
 Everton,Nørgaard,10,0,0,0,0.0,0.0,0.0
@@ -298,34 +299,34 @@ Everton,Barry,1433,7,2,0,1.0,0.4117647058823529,0.14285714285714285
 Everton,Maitland-Niles,374,1,1,0,1.0,0.058823529411764705,0.07142857142857142
 Everton,Graham,0,0,0,0,1.0,0.0,0.0
 Everton,G. Pickford,0,0,0,0,1.0,0.0,0.0
-Fulham,Leno,1530,0,0,0,1.0,0.0,0.0
+Fulham,Leno,1620,0,0,0,1.0,0.0,0.0
 Fulham,Lecomte,0,0,0,0,0.0,0.0,0.0
 Fulham,McNally,0,0,0,0,0.0,0.0,0.0
 Fulham,Andersen,235,0,0,0,1.0,0.0,0.0
-Fulham,Robinson,1157,0,1,0,1.0,0.0,0.08333333333333333
+Fulham,Robinson,1247,0,1,0,1.0,0.0,0.08333333333333333
 Fulham,J.Cuenca,156,0,0,0,1.0,0.0,0.0
-Fulham,Tete,691,1,0,0,1.0,0.07692307692307693,0.0
-Fulham,Bassey,1440,0,1,0,1.0,0.0,0.08333333333333333
-Fulham,Castagne,1007,0,2,0,1.0,0.0,0.16666666666666666
-Fulham,Iwobi,1277,1,1,0,1.0,0.07692307692307693,0.08333333333333333
-Fulham,Smith Rowe,41,0,0,0,1.0,0.0,0.0
-Fulham,Kevin,235,0,0,0,1.0,0.0,0.0
-Fulham,Bobb,805,1,1,0,0.0,0.07692307692307693,0.08333333333333333
-Fulham,Berge,1366,0,1,0,1.0,0.0,0.08333333333333333
-Fulham,Cairney,204,0,0,0,1.0,0.0,0.0
-Fulham,King,1063,2,2,0,0.0,0.15384615384615385,0.16666666666666666
-Fulham,Sessegnon,402,1,0,0,0.0,0.07692307692307693,0.0
+Fulham,Tete,756,1,0,0,1.0,0.07142857142857142,0.0
+Fulham,Bassey,1530,1,1,0,1.0,0.07142857142857142,0.08333333333333333
+Fulham,Castagne,1097,0,2,0,1.0,0.0,0.16666666666666666
+Fulham,Iwobi,1359,1,1,0,1.0,0.07142857142857142,0.08333333333333333
+Fulham,Smith Rowe,48,0,0,0,1.0,0.0,0.0
+Fulham,Kevin,259,0,0,0,1.0,0.0,0.0
+Fulham,Bobb,805,1,1,0,0.0,0.07142857142857142,0.08333333333333333
+Fulham,Berge,1456,0,1,0,1.0,0.0,0.08333333333333333
+Fulham,Cairney,282,0,0,0,1.0,0.0,0.0
+Fulham,King,1063,2,2,0,0.0,0.14285714285714285,0.16666666666666666
+Fulham,Sessegnon,402,1,0,0,0.0,0.07142857142857142,0.0
 Fulham,Reed,45,0,0,0,1.0,0.0,0.0
-Fulham,Muniz,676,4,1,0,1.0,0.3076923076923077,0.08333333333333333
+Fulham,Muniz,766,4,1,0,1.0,0.2857142857142857,0.08333333333333333
 Fulham,Kusi-Asare,0,0,0,0,1.0,0.0,0.0
-Fulham,Gonzalo,1021,1,0,0,1.0,0.07692307692307693,0.0
-Fulham,Palacios,478,1,1,0,1.0,0.07692307692307693,0.08333333333333333
-Fulham,Charles,1237,0,1,0,1.0,0.0,0.08333333333333333
+Fulham,Gonzalo,1032,1,0,0,1.0,0.07142857142857142,0.0
+Fulham,Palacios,478,1,1,0,1.0,0.07142857142857142,0.08333333333333333
+Fulham,Charles,1319,0,1,0,1.0,0.0,0.08333333333333333
 Fulham,De Fougerolles,0,0,0,0,0.0,0.0,0.0
 Fulham,Zepa,82,0,0,0,1.0,0.0,0.0
-Fulham,Larsson,216,1,0,0,1.0,0.07692307692307693,0.0
+Fulham,Larsson,223,1,0,0,1.0,0.07142857142857142,0.0
 Fulham,Ángel,99,0,0,0,1.0,0.0,0.0
-Fulham,Affengruber,1251,0,0,0,1.0,0.0,0.0
+Fulham,Affengruber,1341,0,0,0,1.0,0.0,0.0
 Fulham,Kaiser,0,0,0,0,1.0,0.0,0.0
 Fulham,Casey,0,0,0,0,1.0,0.0,0.0
 Hull,Iroegbunam,405,1,1,0,0.0,0.045454545454545456,0.05263157894736842
@@ -363,7 +364,7 @@ Hull,Tzolakis,1620,0,0,0,1.0,0.0,0.0
 Hull,Hjertø-Dahl,118,0,0,0,1.0,0.0,0.0
 Hull,Stroud,700,0,1,0,0.0,0.0,0.05263157894736842
 Hull,Herrington,521,0,0,0,1.0,0.0,0.0
-Hull,Mendy,1112,1,1,0,0.5,0.045454545454545456,0.05263157894736842
+Hull,Mendy,1112,1,1,0,0.0,0.045454545454545456,0.05263157894736842
 Hull,Gourna-Douath,702,1,1,0,1.0,0.045454545454545456,0.05263157894736842
 Hull,Cho,393,1,0,0,1.0,0.045454545454545456,0.0
 Hull,Ansah,220,1,0,0,1.0,0.045454545454545456,0.0
@@ -372,39 +373,39 @@ Hull,Norton-Cuffy,541,0,0,0,1.0,0.0,0.0
 Hull,Thomas,800,1,2,0,1.0,0.045454545454545456,0.10526315789473684
 Hull,Mouzakitis,35,0,0,0,1.0,0.0,0.0
 Hull,Robinson,0,0,0,0,1.0,0.0,0.0
-Ipswich,Diop,1485,0,0,0,1.0,0.0,0.0
-Ipswich,Lukić,964,0,1,0,1.0,0.0,0.06666666666666667
-Ipswich,Walton,1170,0,0,0,1.0,0.0,0.0
+Ipswich,Diop,1575,0,0,0,1.0,0.0,0.0
+Ipswich,Lukić,1037,0,1,0,0.5,0.0,0.06666666666666667
+Ipswich,Walton,1260,0,0,0,1.0,0.0,0.0
 Ipswich,Palmer,0,0,0,0,1.0,0.0,0.0
 Ipswich,Button,0,0,0,0,1.0,0.0,0.0
 Ipswich,Kipré,47,0,0,0,1.0,0.0,0.0
-Ipswich,O'Shea,1530,1,0,0,1.0,0.05555555555555555,0.0
-Ipswich,Davis,1447,3,2,0,1.0,0.16666666666666666,0.13333333333333333
+Ipswich,O'Shea,1620,1,0,0,1.0,0.05555555555555555,0.0
+Ipswich,Davis,1537,3,2,0,1.0,0.16666666666666666,0.13333333333333333
 Ipswich,Greaves,727,0,0,0,1.0,0.0,0.0
 Ipswich,Johnson,0,0,0,0,0.0,0.0,0.0
 Ipswich,Furlong,107,0,0,0,0.0,0.0,0.0
-Ipswich,Núñez,152,0,0,0,1.0,0.0,0.0
-Ipswich,Matusiwa,288,0,1,0,1.0,0.0,0.06666666666666667
+Ipswich,Núñez,171,0,0,0,1.0,0.0,0.0
+Ipswich,Matusiwa,378,0,1,0,1.0,0.0,0.06666666666666667
 Ipswich,Burns,0,0,0,0,0.0,0.0,0.0
 Ipswich,Taylor,0,0,0,0,1.0,0.0,0.0
-Ipswich,Clarke,572,2,2,0,1.0,0.1111111111111111,0.13333333333333333
+Ipswich,Clarke,642,2,2,0,1.0,0.1111111111111111,0.13333333333333333
 Ipswich,Ogbene,0,0,0,0,0.0,0.0,0.0
-Ipswich,Fatawu,1039,0,2,0,1.0,0.0,0.13333333333333333
-Ipswich,Emersonn,930,3,1,0,1.0,0.16666666666666666,0.06666666666666667
+Ipswich,Fatawu,1073,0,2,0,1.0,0.0,0.13333333333333333
+Ipswich,Emersonn,964,3,1,0,1.0,0.16666666666666666,0.06666666666666667
 Ipswich,Hirst,0,0,0,0,0.0,0.0,0.0
-Ipswich,Philogene,380,0,0,0,1.0,0.0,0.0
+Ipswich,Philogene,399,0,0,0,1.0,0.0,0.0
 Ipswich,Szmodics,0,0,0,0,0.0,0.0,0.0
-Ipswich,Akpom,174,1,0,0,1.0,0.05555555555555555,0.0
+Ipswich,Akpom,229,1,0,0,1.0,0.05555555555555555,0.0
 Ipswich,Walle Egeli,19,0,0,0,1.0,0.0,0.0
 Ipswich,Al-Hamadi,0,0,0,0,0.0,0.0,0.0
 Ipswich,McAteer,42,0,0,0,1.0,0.0,0.0
 Ipswich,Mehmeti,10,0,0,0,1.0,0.0,0.0
 Ipswich,Van Oevelen,0,0,0,0,0.0,0.0,0.0
-Ipswich,Maeda,676,1,0,0,1.0,0.05555555555555555,0.0
+Ipswich,Maeda,731,1,0,0,1.0,0.05555555555555555,0.0
 Ipswich,Scherpen,360,0,0,0,1.0,0.0,0.0
-Ipswich,Florentino,782,2,0,0,1.0,0.1111111111111111,0.0
-Ipswich,Enciso,1332,2,3,0,1.0,0.1111111111111111,0.2
-Ipswich,Ouattara,1167,1,3,0,1.0,0.05555555555555555,0.2
+Ipswich,Florentino,798,2,0,0,1.0,0.1111111111111111,0.0
+Ipswich,Enciso,1402,2,3,0,1.0,0.1111111111111111,0.2
+Ipswich,Ouattara,1257,1,3,0,1.0,0.05555555555555555,0.2
 Ipswich,Humphreys,0,0,0,0,0.0,0.0,0.0
 Ipswich,Palacios,868,0,0,0,0.0,0.0,0.0
 Ipswich,Flemming,466,2,0,0,1.0,0.1111111111111111,0.0
@@ -440,42 +441,42 @@ Leeds,Zetterer,0,0,0,0,1.0,0.0,0.0
 Leeds,Bard,250,0,0,0,1.0,0.0,0.0
 Leeds,Bahoya,12,0,0,0,1.0,0.0,0.0
 Leeds,Mills,0,0,0,0,1.0,0.0,0.0
-Liverpool,A.Becker,1530,0,0,0,1.0,0.0,0.0
+Liverpool,A.Becker,1620,0,0,0,1.0,0.0,0.0
 Liverpool,Mamardashvili,0,0,0,0,1.0,0.0,0.0
 Liverpool,Woodman,0,0,0,0,1.0,0.0,0.0
 Liverpool,Pecsi,0,0,0,0,0.0,0.0,0.0
 Liverpool,Jaros,0,0,0,0,0.0,0.0,0.0
 Liverpool,Davies,0,0,0,0,1.0,0.0,0.0
 Liverpool,Virgil,1260,0,0,0,0.5,0.0,0.0
-Liverpool,Frimpong,381,0,0,0,1.0,0.0,0.0
-Liverpool,Kerkez,1381,0,0,0,0.0,0.0,0.0
-Liverpool,Gomez,197,0,0,0,1.0,0.0,0.0
+Liverpool,Frimpong,426,0,0,0,1.0,0.0,0.0
+Liverpool,Kerkez,1381,0,0,0,1.0,0.0,0.0
+Liverpool,Gomez,218,0,0,0,1.0,0.0,0.0
 Liverpool,Bradley,0,0,0,0,0.0,0.0,0.0
 Liverpool,Lucky,0,0,0,0,1.0,0.0,0.0
-Liverpool,Jacquet,1492,0,0,0,1.0,0.0,0.0
-Liverpool,Leoni,0,0,0,0,1.0,0.0,0.0
-Liverpool,Tsimikas,144,0,0,0,1.0,0.0,0.0
+Liverpool,Jacquet,1582,0,0,0,1.0,0.0,0.0
+Liverpool,Leoni,1,0,0,0,1.0,0.0,0.0
+Liverpool,Tsimikas,212,0,0,0,1.0,0.0,0.0
 Liverpool,Ramsay,0,0,0,0,0.0,0.0,0.0
-Liverpool,Wirtz,1340,3,8,0,1.0,0.13043478260869565,0.3333333333333333
-Liverpool,Gakpo,778,3,3,0,0.5,0.13043478260869565,0.125
-Liverpool,Szoboszlai,1188,3,2,0,1.0,0.13043478260869565,0.08333333333333333
-Liverpool,Ngumoha,516,1,1,0,1.0,0.043478260869565216,0.041666666666666664
-Liverpool,Chiesa,10,0,0,0,1.0,0.0,0.0
-Liverpool,Gravenberch,341,0,1,0,0.0,0.0,0.041666666666666664
-Liverpool,Mac Allister,1187,2,1,0,1.0,0.08695652173913043,0.041666666666666664
+Liverpool,Wirtz,1430,4,10,0,1.0,0.14285714285714285,0.3448275862068966
+Liverpool,Gakpo,778,3,3,0,0.5,0.10714285714285714,0.10344827586206896
+Liverpool,Szoboszlai,1278,3,4,0,1.0,0.10714285714285714,0.13793103448275862
+Liverpool,Ngumoha,561,1,2,0,1.0,0.03571428571428571,0.06896551724137931
+Liverpool,Chiesa,31,1,0,0,1.0,0.03571428571428571,0.0
+Liverpool,Gravenberch,341,0,1,0,0.0,0.0,0.034482758620689655
+Liverpool,Mac Allister,1277,3,1,0,1.0,0.10714285714285714,0.034482758620689655
 Liverpool,C.Jones,0,0,0,0,0.0,0.0,0.0
 Liverpool,Endo,0,0,0,0,0.0,0.0,0.0
-Liverpool,Nyoni,630,0,0,0,1.0,0.0,0.0
+Liverpool,Nyoni,720,1,0,0,1.0,0.03571428571428571,0.0
 Liverpool,Bajcetic,0,0,0,0,0.0,0.0,0.0
-Liverpool,Munoz,818,3,2,0,1.0,0.13043478260869565,0.08333333333333333
+Liverpool,Munoz,818,3,2,0,0.5,0.10714285714285714,0.06896551724137931
 Liverpool,McConnell,2,0,0,0,1.0,0.0,0.0
-Liverpool,Isak,1319,7,1,0,1.0,0.30434782608695654,0.041666666666666664
+Liverpool,Isak,1403,7,1,0,1.0,0.25,0.034482758620689655
 Liverpool,Ekitiké,0,0,0,0,0.0,0.0,0.0
-Liverpool,Koumas,186,0,0,0,1.0,0.0,0.0
+Liverpool,Koumas,191,1,0,0,1.0,0.03571428571428571,0.0
 Liverpool,Danns,0,0,0,0,1.0,0.0,0.0
 Liverpool,Elliott,0,0,0,0,0.0,0.0,0.0
-Liverpool,Araujo,1109,0,0,0,1.0,0.0,0.0
-Liverpool,Barcola,897,1,5,0,0.5,0.043478260869565216,0.20833333333333334
+Liverpool,Araujo,1199,0,0,0,1.0,0.0,0.0
+Liverpool,Barcola,965,1,5,0,0.5,0.03571428571428571,0.1724137931034483
 Liverpool,Chambers,0,0,0,0,1.0,0.0,0.0
 Liverpool,Ndiaye,0,0,0,0,1.0,0.0,0.0
 Liverpool,Wright,0,0,0,0,1.0,0.0,0.0
@@ -512,106 +513,106 @@ Man City,McAidoo,32,0,0,0,1.0,0.0,0.0
 Man City,Braithwaite,1,0,0,0,1.0,0.0,0.0
 Man City,Allan,41,0,0,0,1.0,0.0,0.0
 Man City,Samba,0,0,0,0,1.0,0.0,0.0
-Man United,Tielemans,1136,2,1,0,1.0,0.09090909090909091,0.043478260869565216
+Man United,Tielemans,1221,2,1,0,1.0,0.08333333333333333,0.04
 Man United,Baleba,232,0,0,0,0.0,0.0,0.0
-Man United,Andrey Santos,582,0,0,0,1.0,0.0,0.0
+Man United,Andrey Santos,672,0,0,0,0.0,0.0,0.0
 Man United,Darlow,0,0,0,0,1.0,0.0,0.0
-Man United,Lammens,1530,0,0,0,1.0,0.0,0.0
+Man United,Lammens,1620,0,0,0,1.0,0.0,0.0
 Man United,Bayindir,0,0,0,0,0.0,0.0,0.0
 Man United,Heaton,0,0,0,0,1.0,0.0,0.0
-Man United,Dorgu,534,1,2,0,0.5,0.045454545454545456,0.08695652173913043
+Man United,Dorgu,624,1,2,0,1.0,0.041666666666666664,0.08
 Man United,De Ligt,256,0,0,0,0.5,0.0,0.0
-Man United,Dalot,1194,0,1,0,1.0,0.0,0.043478260869565216
-Man United,Maguire,1359,0,2,0,1.0,0.0,0.08695652173913043
+Man United,Dalot,1198,0,1,0,1.0,0.0,0.04
+Man United,Maguire,1449,0,2,0,1.0,0.0,0.08
 Man United,Martinez,791,0,0,0,0.5,0.0,0.0
 Man United,Yoro,630,0,0,0,0.0,0.0,0.0
 Man United,Heaven,352,0,0,0,1.0,0.0,0.0
-Man United,Mazraoui,436,0,1,0,1.0,0.0,0.043478260869565216
-Man United,Shaw,875,1,1,0,1.0,0.045454545454545456,0.043478260869565216
+Man United,Mazraoui,526,0,1,0,1.0,0.0,0.04
+Man United,Shaw,965,1,1,0,1.0,0.041666666666666664,0.04
 Man United,Amass,0,0,0,0,1.0,0.0,0.0
 Man United,Fredricson,0,0,0,0,0.0,0.0,0.0
-Man United,B.Fernandes,1440,7,5,0,1.0,0.3181818181818182,0.21739130434782608
-Man United,Mbeumo,1324,5,2,0,1.0,0.22727272727272727,0.08695652173913043
-Man United,Cunha,883,3,4,0,0.5,0.13636363636363635,0.17391304347826086
-Man United,Rashford,574,1,2,0,1.0,0.045454545454545456,0.08695652173913043
-Man United,Mount,511,0,1,0,0.5,0.0,0.043478260869565216
-Man United,Amad,474,0,0,0,1.0,0.0,0.0
-Man United,Mainoo,1027,0,1,0,1.0,0.0,0.043478260869565216
+Man United,B.Fernandes,1530,8,5,0,1.0,0.3333333333333333,0.2
+Man United,Mbeumo,1389,5,3,0,1.0,0.20833333333333334,0.12
+Man United,Cunha,883,3,4,0,0.5,0.125,0.16
+Man United,Rashford,664,2,3,0,1.0,0.08333333333333333,0.12
+Man United,Mount,511,0,1,0,0.0,0.0,0.04
+Man United,Amad,498,0,0,0,1.0,0.0,0.0
+Man United,Mainoo,1117,0,1,0,1.0,0.0,0.04
 Man United,Ugarte,0,0,0,0,0.0,0.0,0.0
 Man United,J.Fletcher,0,0,0,0,1.0,0.0,0.0
 Man United,Lacey,98,0,0,0,1.0,0.0,0.0
 Man United,Collyer,0,0,0,0,0.0,0.0,0.0
 Man United,Bendito Mantato,0,0,0,0,1.0,0.0,0.0
-Man United,Fletcher,0,0,0,0,1.0,0.0,0.0
-Man United,Šeško,76,1,0,0,0.0,0.045454545454545456,0.0
-Man United,Zirkzee,348,1,0,0,0.5,0.045454545454545456,0.0
+Man United,Fletcher,1,0,0,0,1.0,0.0,0.0
+Man United,Šeško,76,1,0,0,0.0,0.041666666666666664,0.0
+Man United,Zirkzee,349,1,0,0,1.0,0.041666666666666664,0.0
 Man United,Obi,0,0,0,0,0.0,0.0,0.0
 Man United,Armer,0,0,0,0,1.0,0.0,0.0
 Man United,Munro,0,0,0,0,1.0,0.0,0.0
-Newcastle,N.Gonzalez,829,0,1,0,1.0,0.0,0.041666666666666664
+Newcastle,N.Gonzalez,919,0,1,0,1.0,0.0,0.038461538461538464
 Newcastle,Pope,0,0,0,0,1.0,0.0,0.0
 Newcastle,Gillespie,0,0,0,0,1.0,0.0,0.0
 Newcastle,Jaouen,0,0,0,0,0.0,0.0,0.0
-Newcastle,Thiaw,1326,1,1,0,0.5,0.04,0.041666666666666664
+Newcastle,Thiaw,1416,1,2,0,1.0,0.037037037037037035,0.07692307692307693
 Newcastle,Schär,228,0,0,0,1.0,0.0,0.0
-Newcastle,Botman,664,1,0,0,1.0,0.04,0.0
-Newcastle,Burn,867,0,0,0,1.0,0.0,0.0
-Newcastle,Hall,1529,1,2,0,1.0,0.04,0.08333333333333333
-Newcastle,Livramento,183,0,1,0,0.0,0.0,0.041666666666666664
+Newcastle,Botman,665,1,0,0,1.0,0.037037037037037035,0.0
+Newcastle,Burn,957,0,0,0,0.0,0.0,0.0
+Newcastle,Hall,1619,1,2,0,1.0,0.037037037037037035,0.07692307692307693
+Newcastle,Livramento,183,0,1,0,0.0,0.0,0.038461538461538464
 Newcastle,A.Murphy,0,0,0,0,0.0,0.0,0.0
-Newcastle,Barnes,1495,8,4,0,1.0,0.32,0.16666666666666666
-Newcastle,Elanga,653,2,1,0,1.0,0.08,0.041666666666666664
-Newcastle,J.Ramsey,635,1,1,0,1.0,0.04,0.041666666666666664
-Newcastle,J.Murphy,775,2,4,0,1.0,0.08,0.16666666666666666
-Newcastle,Joelinton,495,1,1,0,1.0,0.04,0.041666666666666664
-Newcastle,L.Miley,1203,0,0,0,1.0,0.0,0.0
-Newcastle,Willock,892,2,2,0,1.0,0.08,0.08333333333333333
-Newcastle,Touré,132,1,0,0,1.0,0.04,0.0
+Newcastle,Barnes,1585,10,4,0,1.0,0.37037037037037035,0.15384615384615385
+Newcastle,Elanga,681,2,1,0,1.0,0.07407407407407407,0.038461538461538464
+Newcastle,J.Ramsey,696,1,2,0,1.0,0.037037037037037035,0.07692307692307693
+Newcastle,J.Murphy,836,2,4,0,1.0,0.07407407407407407,0.15384615384615385
+Newcastle,Joelinton,523,1,1,0,1.0,0.037037037037037035,0.038461538461538464
+Newcastle,L.Miley,1293,0,0,0,1.0,0.0,0.0
+Newcastle,Willock,953,2,2,0,1.0,0.07407407407407407,0.07692307692307693
+Newcastle,Touré,132,1,0,0,1.0,0.037037037037037035,0.0
 Newcastle,Steur,372,0,0,0,1.0,0.0,0.0
-Newcastle,Woltemade,19,0,1,0,0.0,0.0,0.041666666666666664
-Newcastle,Wissa,776,1,1,0,1.0,0.04,0.041666666666666664
-Newcastle,Osula,670,1,2,0,1.0,0.04,0.08333333333333333
+Newcastle,Woltemade,19,0,1,0,0.0,0.0,0.038461538461538464
+Newcastle,Wissa,776,1,1,0,1.0,0.037037037037037035,0.038461538461538464
+Newcastle,Osula,679,1,2,0,1.0,0.037037037037037035,0.07692307692307693
 Newcastle,Neave,0,0,0,0,0.0,0.0,0.0
-Newcastle,Bamba,77,0,0,0,1.0,0.0,0.0
-Newcastle,Horníček,1530,0,0,0,1.0,0.0,0.0
-Newcastle,Dedić,811,0,2,0,1.0,0.0,0.08333333333333333
+Newcastle,Bamba,105,0,0,0,1.0,0.0,0.0
+Newcastle,Horníček,1620,0,0,0,1.0,0.0,0.0
+Newcastle,Dedić,811,0,2,0,1.0,0.0,0.07692307692307693
 Newcastle,Shahar,0,0,0,0,0.0,0.0,0.0
-Newcastle,Fernandez-Pardo,569,3,0,0,1.0,0.12,0.0
+Newcastle,Fernandez-Pardo,649,3,0,0,1.0,0.1111111111111111,0.0
 Newcastle,Miley,0,0,0,0,1.0,0.0,0.0
 Newcastle,Pivas,0,0,0,0,1.0,0.0,0.0
 Newcastle,Salia,0,0,0,0,1.0,0.0,0.0
 Newcastle,Mills,0,0,0,0,1.0,0.0,0.0
 Newcastle,Thompson,0,0,0,0,1.0,0.0,0.0
 Newcastle,Bernardinho Cá,0,0,0,0,1.0,0.0,0.0
-Nott'm Forest,Delap,1150,5,2,0,1.0,0.29411764705882354,0.13333333333333333
-Nott'm Forest,Muñoz,1212,0,2,0,0.5,0.0,0.13333333333333333
-Nott'm Forest,Sels,1530,0,0,0,1.0,0.0,0.0
+Nott'm Forest,Delap,1240,6,2,0,1.0,0.3157894736842105,0.125
+Nott'm Forest,Muñoz,1212,0,2,0,0.5,0.0,0.125
+Nott'm Forest,Sels,1620,0,0,0,1.0,0.0,0.0
 Nott'm Forest,John,0,0,0,0,1.0,0.0,0.0
-Nott'm Forest,N.Williams,1353,1,1,0,1.0,0.058823529411764705,0.06666666666666667
+Nott'm Forest,N.Williams,1443,1,2,0,1.0,0.05263157894736842,0.125
 Nott'm Forest,Morato,0,0,0,0,0.0,0.0,0.0
-Nott'm Forest,Milenković,834,0,1,0,1.0,0.0,0.06666666666666667
-Nott'm Forest,Murillo,1439,0,1,0,1.0,0.0,0.06666666666666667
-Nott'm Forest,Aina,441,0,0,0,1.0,0.0,0.0
-Nott'm Forest,Jair Cunha,1319,1,0,0,0.5,0.058823529411764705,0.0
+Nott'm Forest,Milenković,924,0,1,0,1.0,0.0,0.0625
+Nott'm Forest,Murillo,1529,0,1,0,1.0,0.0,0.0625
+Nott'm Forest,Aina,450,0,0,0,1.0,0.0,0.0
+Nott'm Forest,Jair Cunha,1409,1,0,0,1.0,0.05263157894736842,0.0
 Nott'm Forest,Savona,0,0,0,0,0.0,0.0,0.0
 Nott'm Forest,O.Richards,0,0,0,0,1.0,0.0,0.0
 Nott'm Forest,Abbott,0,0,0,0,0.0,0.0,0.0
-Nott'm Forest,Netz,270,0,0,0,1.0,0.0,0.0
+Nott'm Forest,Netz,350,0,0,0,1.0,0.0,0.0
 Nott'm Forest,Bindon,0,0,0,0,0.0,0.0,0.0
-Nott'm Forest,Gibbs-White,1440,3,4,0,1.0,0.17647058823529413,0.26666666666666666
+Nott'm Forest,Gibbs-White,1530,4,4,0,1.0,0.21052631578947367,0.25
 Nott'm Forest,Hudson-Odoi,89,0,0,0,1.0,0.0,0.0
-Nott'm Forest,Ndoye,945,4,1,0,1.0,0.23529411764705882,0.06666666666666667
+Nott'm Forest,Ndoye,961,4,1,0,0.5,0.21052631578947367,0.0625
 Nott'm Forest,Hutchinson,0,0,0,0,0.0,0.0,0.0
 Nott'm Forest,Bakwa,0,0,0,0,0.0,0.0,0.0
-Nott'm Forest,McAtee,1019,0,0,0,1.0,0.0,0.0
+Nott'm Forest,McAtee,1099,0,0,0,1.0,0.0,0.0
 Nott'm Forest,Dominguez,74,0,0,0,1.0,0.0,0.0
-Nott'm Forest,I.Sangaré,411,0,1,0,1.0,0.0,0.06666666666666667
-Nott'm Forest,Yates,379,1,0,0,1.0,0.058823529411764705,0.0
-Nott'm Forest,Wood,204,0,0,0,0.0,0.0,0.0
-Nott'm Forest,Igor Jesus,573,2,0,0,1.0,0.11764705882352941,0.0
+Nott'm Forest,I.Sangaré,481,0,1,0,1.0,0.0,0.0625
+Nott'm Forest,Yates,388,1,0,0,1.0,0.05263157894736842,0.0
+Nott'm Forest,Wood,204,0,0,0,1.0,0.0,0.0
+Nott'm Forest,Igor Jesus,646,2,0,0,1.0,0.10526315789473684,0.0
 Nott'm Forest,Kalimuendo,67,0,0,0,1.0,0.0,0.0
-Nott'm Forest,Schlager,1296,0,2,0,0.5,0.0,0.13333333333333333
-Nott'm Forest,Diomande,793,0,0,0,1.0,0.0,0.0
+Nott'm Forest,Schlager,1315,0,2,0,1.0,0.0,0.125
+Nott'm Forest,Diomande,793,0,0,0,0.5,0.0,0.0
 Nott'm Forest,Benda,0,0,0,0,1.0,0.0,0.0
 Nott'm Forest,McDonnell,0,0,0,0,1.0,0.0,0.0
 Tottenham,Van Hecke,1485,2,0,0,1.0,0.1111111111111111,0.0
@@ -656,38 +657,40 @@ Tottenham,Mudryk,16,0,0,0,0.0,0.0,0.0
 Tottenham,Williams-Barnett,430,1,1,0,1.0,0.05555555555555555,0.06666666666666667
 Tottenham,Gunter,0,0,0,0,1.0,0.0,0.0
 Tottenham,Knightbridge,0,0,0,0,1.0,0.0,0.0
-Sunderland,Danso,826,1,0,0,1.0,0.0625,0.0
-Sunderland,Roefs,1530,0,0,0,1.0,0.0,0.0
+Sunderland,Danso,916,1,0,0,1.0,0.0625,0.0
+Sunderland,Roefs,1620,0,0,0,1.0,0.0,0.0
 Sunderland,Patterson,0,0,0,0,0.0,0.0,0.0
 Sunderland,Ellborg,0,0,0,0,1.0,0.0,0.0
-Sunderland,Ballard,458,0,0,0,1.0,0.0,0.0
-Sunderland,Mukiele,1310,1,1,0,1.0,0.0625,0.0625
-Sunderland,Hume,1270,1,4,0,1.0,0.0625,0.25
+Sunderland,Ballard,477,0,0,0,1.0,0.0,0.0
+Sunderland,Mukiele,1400,1,1,0,1.0,0.0625,0.0625
+Sunderland,Hume,1360,1,4,0,1.0,0.0625,0.25
 Sunderland,Alderete,209,0,0,0,0.5,0.0,0.0
-Sunderland,Reinildo,1422,0,0,0,1.0,0.0,0.0
+Sunderland,Reinildo,1512,0,0,0,1.0,0.0,0.0
 Sunderland,Seelt,0,0,0,0,0.0,0.0,0.0
 Sunderland,Hjelde,0,0,0,0,0.0,0.0,0.0
-Sunderland,O'Nien,997,1,2,0,1.0,0.0625,0.125
+Sunderland,O'Nien,1087,1,2,0,1.0,0.0625,0.125
 Sunderland,Masuaku,0,0,0,0,0.0,0.0,0.0
 Sunderland,Meunier,724,0,1,0,0.5,0.0,0.0625
-Sunderland,E.Le Fée,1021,3,1,0,0.5,0.1875,0.0625
-Sunderland,Diarra,240,0,1,0,1.0,0.0,0.0625
+Sunderland,E.Le Fée,1040,3,1,0,1.0,0.1875,0.0625
+Sunderland,Diarra,240,0,1,0,0.5,0.0,0.0625
 Sunderland,Xhaka,813,0,1,0,0.0,0.0,0.0625
-Sunderland,Sadiki,1312,1,0,0,1.0,0.0625,0.0
+Sunderland,Sadiki,1402,1,0,0,1.0,0.0625,0.0
 Sunderland,Adingra,0,0,0,0,0.0,0.0,0.0
 Sunderland,Mundle,1,0,0,0,0.0,0.0,0.0
 Sunderland,Rigg,520,0,0,0,0.5,0.0,0.0
 Sunderland,Talbi,501,0,0,0,0.0,0.0,0.0
-Sunderland,Jocelin.T,38,0,0,0,1.0,0.0,0.0
-Sunderland,N.Angulo,847,2,1,0,0.0,0.125,0.0625
+Sunderland,Jocelin.T,108,0,0,0,1.0,0.0,0.0
+Sunderland,N.Angulo,847,2,1,0,1.0,0.125,0.0625
 Sunderland,Brobbey,664,3,1,0,0.0,0.1875,0.0625
-Sunderland,Isidor,648,3,2,0,1.0,0.1875,0.125
-Sunderland,Methalie,108,0,0,0,1.0,0.0,0.0
-Sunderland,Ahoka,741,0,0,0,1.0,0.0,0.0
+Sunderland,Isidor,718,3,2,0,1.0,0.1875,0.125
+Sunderland,Methalie,108,0,0,0,0.5,0.0,0.0
+Sunderland,Ahoka,831,0,0,0,1.0,0.0,0.0
 Sunderland,Fofana,195,0,0,0,1.0,0.0,0.0
 Sunderland,J.Angulo,10,0,0,0,1.0,0.0,0.0
-Sunderland,Tutierov,224,0,1,0,1.0,0.0,0.0625
+Sunderland,Tutierov,314,0,1,0,1.0,0.0,0.0625
 Sunderland,Browne,0,0,0,0,0.0,0.0,0.0
 Sunderland,Proctor,0,0,0,0,1.0,0.0,0.0
 Sunderland,Jones,0,0,0,0,1.0,0.0,0.0
 Sunderland,Whittaker,0,0,0,0,1.0,0.0,0.0
+Sunderland,Kindon,0,0,0,0,1.0,0.0,0.0
+Sunderland,Scott,0,0,0,0,1.0,0.0,0.0
