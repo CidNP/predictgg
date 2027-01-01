@@ -1,7 +1,42 @@
 {
   "generated": "2027-01-01",
   "day": "20270101",
-  "live": [],
+  "live": [
+    {
+      "league": "EPL",
+      "home": "Sheffield United",
+      "away": "Everton",
+      "score": "3\u20130",
+      "clock": "76'",
+      "p_H": 99.9,
+      "p_D": 0.1,
+      "p_A": 0.0,
+      "called": "H",
+      "called_prob": 99.9,
+      "lineup_status": "Confirmed",
+      "home_avail": 0.76,
+      "away_avail": 0.43,
+      "home_euro": 30,
+      "away_euro": 5
+    },
+    {
+      "league": "EPL",
+      "home": "Leeds",
+      "away": "Everton",
+      "score": "3\u20130",
+      "clock": "74'",
+      "p_H": 99.9,
+      "p_D": 0.1,
+      "p_A": 0.0,
+      "called": "H",
+      "called_prob": 99.9,
+      "lineup_status": "Not available",
+      "home_avail": 0.96,
+      "away_avail": 1.0,
+      "home_euro": 5,
+      "away_euro": 5
+    }
+  ],
   "upcoming": [
     {
       "date": "2027-01-01",
