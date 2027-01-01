@@ -80,7 +80,7 @@ Bournemouth,Tavernier,1391,6,1,0,1.0,0.2727272727272727,0.05
 Bournemouth,Scott,880,1,3,0,1.0,0.045454545454545456,0.15
 Bournemouth,Kluivert,1010,4,4,0,1.0,0.18181818181818182,0.2
 Bournemouth,Cook,548,0,1,0,1.0,0.0,0.05
-Bournemouth,Gannon-Doak,105,0,0,0,1.0,0.0,0.0
+Bournemouth,Gannon-Doak,105,0,0,0,0.0,0.0,0.0
 Bournemouth,Adams,1397,0,0,0,1.0,0.0,0.0
 Bournemouth,Brooks,199,1,0,0,1.0,0.045454545454545456,0.0
 Bournemouth,Christie,684,0,1,0,0.0,0.0,0.05
@@ -268,8 +268,8 @@ Crystal Palace,Tomiyasu,189,0,0,0,1.0,0.0,0.0
 Crystal Palace,Khalaili,1072,1,0,0,1.0,0.045454545454545456,0.0
 Crystal Palace,Gozo,50,0,0,0,1.0,0.0,0.0
 Crystal Palace,Ahanor,160,0,0,0,0.0,0.0,0.0
-Crystal Palace,Chilwell,314,1,0,0,0.5,0.045454545454545456,0.0
-Crystal Palace,Timber,598,0,2,0,0.0,0.0,0.09090909090909091
+Crystal Palace,Chilwell,314,1,0,0,0.0,0.045454545454545456,0.0
+Crystal Palace,Timber,598,0,2,0,0.5,0.0,0.09090909090909091
 Crystal Palace,Osorio,435,2,5,0,1.0,0.09090909090909091,0.22727272727272727
 Crystal Palace,Benetton,0,0,0,0,1.0,0.0,0.0
 Crystal Palace,Benamar,0,0,0,0,1.0,0.0,0.0
@@ -337,7 +337,7 @@ Hull,Lo-Tutala,0,0,0,0,0.0,0.0,0.0
 Hull,Egan,1352,1,0,0,1.0,0.045454545454545456,0.0
 Hull,Hughes,45,0,0,0,1.0,0.0,0.0
 Hull,Ajayi,1571,1,0,0,1.0,0.045454545454545456,0.0
-Hull,Coyle,1027,0,0,0,0.0,0.0,0.0
+Hull,Coyle,1027,0,0,0,1.0,0.0,0.0
 Hull,Drameh,65,0,0,0,0.0,0.0,0.0
 Hull,Giles,1024,0,2,0,1.0,0.0,0.10526315789473684
 Hull,Jacob,0,0,0,0,0.0,0.0,0.0
@@ -362,7 +362,7 @@ Hull,Targett,5,0,0,0,0.0,0.0,0.0
 Hull,Morita,106,0,0,0,0.0,0.0,0.0
 Hull,Tzolakis,1620,0,0,0,1.0,0.0,0.0
 Hull,Hjertø-Dahl,118,0,0,0,1.0,0.0,0.0
-Hull,Stroud,700,0,1,0,0.0,0.0,0.05263157894736842
+Hull,Stroud,700,0,1,0,0.5,0.0,0.05263157894736842
 Hull,Herrington,521,0,0,0,1.0,0.0,0.0
 Hull,Mendy,1112,1,1,0,0.0,0.045454545454545456,0.05263157894736842
 Hull,Gourna-Douath,702,1,1,0,1.0,0.045454545454545456,0.05263157894736842
@@ -462,7 +462,7 @@ Liverpool,Gakpo,778,3,3,0,0.5,0.10714285714285714,0.10344827586206896
 Liverpool,Szoboszlai,1278,3,4,0,1.0,0.10714285714285714,0.13793103448275862
 Liverpool,Ngumoha,561,1,2,0,1.0,0.03571428571428571,0.06896551724137931
 Liverpool,Chiesa,31,1,0,0,1.0,0.03571428571428571,0.0
-Liverpool,Gravenberch,341,0,1,0,0.0,0.0,0.034482758620689655
+Liverpool,Gravenberch,341,0,1,0,0.5,0.0,0.034482758620689655
 Liverpool,Mac Allister,1277,3,1,0,1.0,0.10714285714285714,0.034482758620689655
 Liverpool,C.Jones,0,0,0,0,0.0,0.0,0.0
 Liverpool,Endo,0,0,0,0,0.0,0.0,0.0
@@ -590,7 +590,7 @@ Nott'm Forest,Sels,1620,0,0,0,1.0,0.0,0.0
 Nott'm Forest,John,0,0,0,0,1.0,0.0,0.0
 Nott'm Forest,N.Williams,1443,1,2,0,1.0,0.05263157894736842,0.125
 Nott'm Forest,Morato,0,0,0,0,0.0,0.0,0.0
-Nott'm Forest,Milenković,924,0,1,0,1.0,0.0,0.0625
+Nott'm Forest,Milenković,924,0,1,0,0.5,0.0,0.0625
 Nott'm Forest,Murillo,1529,0,1,0,1.0,0.0,0.0625
 Nott'm Forest,Aina,450,0,0,0,1.0,0.0,0.0
 Nott'm Forest,Jair Cunha,1409,1,0,0,1.0,0.05263157894736842,0.0
@@ -676,7 +676,7 @@ Sunderland,Diarra,240,0,1,0,0.5,0.0,0.0625
 Sunderland,Xhaka,813,0,1,0,0.0,0.0,0.0625
 Sunderland,Sadiki,1402,1,0,0,1.0,0.0625,0.0
 Sunderland,Adingra,0,0,0,0,0.0,0.0,0.0
-Sunderland,Mundle,1,0,0,0,0.0,0.0,0.0
+Sunderland,Mundle,1,0,0,0,0.5,0.0,0.0
 Sunderland,Rigg,520,0,0,0,0.5,0.0,0.0
 Sunderland,Talbi,501,0,0,0,0.0,0.0,0.0
 Sunderland,Jocelin.T,108,0,0,0,1.0,0.0,0.0
